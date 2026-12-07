@@ -1,0 +1,7 @@
+{
+    "mae": 3.573296546936035,
+    "rmse": 4.545598116254567,
+    "r2_score": 0.9000234007835388,
+    "total_test_samples": 3060,
+    "sequence_length_days": 60
+}
